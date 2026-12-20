@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Animated, interactive lessons that make computer networking concepts visible — from Ethernet and IP to TCP, DNS and TLS." />
+    <meta name="theme-color" content="#fef4ec" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Net Visualized — Computer Networking Concepts</title>
+    <script>
+      try {
+        var saved = localStorage.getItem('netviz:theme');
+        var root = document.documentElement;
+        if (saved === 'dark' || saved === 'light') root.dataset.theme = saved;
+        else root.dataset.theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
